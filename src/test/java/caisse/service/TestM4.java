@@ -1,7 +1,9 @@
 package caisse.service;
 
 import java.math.BigDecimal;
-import caisse.da.CaisseDAO;
+
+import caisse.dao.CaisseDAO;
+
 import static caisse.service.Caisse.Operation.*;
 
 public class TestM4 {

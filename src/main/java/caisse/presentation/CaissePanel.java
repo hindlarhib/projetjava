@@ -5,7 +5,8 @@ import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.math.BigDecimal;
 import java.util.List;
-import caisse.da.CaisseDAO;
+
+import caisse.dao.CaisseDAO;
 import caisse.service.Caisse;
 import caisse.service.Caisse.Operation;
 

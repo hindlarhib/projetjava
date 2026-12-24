@@ -1,4 +1,4 @@
-package caisse.da;
+package caisse.dao;
 
 import java.math.BigDecimal;
 import java.sql.*;
